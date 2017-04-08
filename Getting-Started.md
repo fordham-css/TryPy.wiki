@@ -6,7 +6,7 @@ This page will cover the various programming principles in each tutorial a bit m
 Variables are the way you store data in a program. They are referenced by a name and can be used to store various types of data. You can store integers (1, 47, -2), floating point numbers (0.25421, 68.21, -97.21123), strings ('John', 'apple', 'word'), and Boolean Values (True and False). Throughout the execution of your program, these values can change values AND types, meaning a variable can hold a string at one point in the code and later be used to hold an integer.
 
 
-Declaring variables is easy in Python. Simply use the '=' operator to assign a name to a value
+Declaring variables is easy in Python. Simply use the '=' operator to assign a name to a value.
 
 ```python
 >>> x = 5
@@ -33,9 +33,11 @@ ValueError: invalid literal for int() with base 10: 'John'
 ```
 
 ### Conditionals
-Conditionals are the way you branch you program execution. You can set certain blocks of code to execute in certain cases and set flags to trigger certain blocks to execute. The basic idea behind conditionals is Boolean Logic, which consist of only two values: True & False (sometimes referred to as 1 and 0). A conditional expression that evaluates to True is executed, and one evaluated to False is not. You can chain operations together using three operands: 'and', 'or', and 'not'. 
+Conditionals are the way you branch you program execution. You can set certain blocks of code to execute in certain cases and set flags to trigger certain blocks to execute. The basic idea behind conditionals is Boolean Logic, which consist of only two values: `True` & `False` (sometimes referred to as 1 and 0). A conditional expression that evaluates to True is executed, and one evaluated to False is not. You can chain operations together using three operands: 'and', 'or', and 'not'. Operations can include checks for equality (`==`), inequality (`!=`), differences (`>`; `<`; `>=`; `<=`), presence in a data structure (`is in`; `is not in`), and Boolean value (`True`/`False`)
 
-### 
+#### Not
+Simple as the name implies, 'not' negates the value of the Boolean variable, flipping it from True to False and vice versa. You can use the `not` operator to negate a value, and the `!=` in a conditional
+
 
 ```python
 >>> flag = True
@@ -43,4 +45,29 @@ Conditionals are the way you branch you program execution. You can set certain b
 ...     print('flag is True')
 ...
 flag is True
->>> if flag 
+>>> flag = not flag  # flag = False 
+>>> if not flag:  # !flag = !False = True
+...     print('Got here!')
+...
+Got here!
+```
+
+
+#### And
+And requires both operands to be True for the expression to be true. Same as `not`, you can use the `and` operator to evaluate if two operands are both `True`
+
+
+```python
+>>> flag1 = True
+>>> flag2 = True
+>>> if flag1 and flag2:  # True and True -> True
+...     print('Made it!')
+...
+Made it!
+>>> flag2 = False
+>>> if flag1 and flag2:  # True and False -> False
+...     print('Won't do anything...')
+...
+>>> 
+```
+
