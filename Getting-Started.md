@@ -79,4 +79,28 @@ Made it!
 ...     print('Still got here!')
 ...
 Still got here!
+>>>
+```
+
+#### Equality Operations
+Just like in your elementary math classes, equality operators work quite similarly in programming
+
+```python
+>>> x = 5
+>>> if x > 2:
+...     print('x is greater than 2')
+...
+x is greater than 2
+>>> if x < 10:
+...     print('x is less than 10')
+...
+x is less than 10
+>>> if x == 5:
+...     print('x equals 5')
+...
+x equals 5
+>>> if x != 7:
+...     print('x does not equal 7')
+x does not equal 7
+>>>
 ```
