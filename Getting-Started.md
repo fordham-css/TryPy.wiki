@@ -15,8 +15,8 @@ Declaring variables is easy in Python. Simply use the '=' operator to assign a n
 >>> x = 'John'
 >>> print('Hello {}!'.format(x))  
 Hello John!
+>>>
 ```
-
 You can typecast a variable to force it to be an arbitrary type. Be warned this will raise a ValueError if the variable type is not able to be cast.  
 ```python
 >>> x = '5'
@@ -30,10 +30,10 @@ You can typecast a variable to force it to be an arbitrary type. Be warned this 
 Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
 ValueError: invalid literal for int() with base 10: 'John'
+>>>
 ```
-
 ### Conditionals
-Conditionals are the way you branch you program execution. You can set certain blocks of code to execute in certain cases and set flags to trigger certain blocks to execute. The basic idea behind conditionals is Boolean Logic, which consist of only two values: `True` & `False` (sometimes referred to as 1 and 0). A conditional expression that evaluates to True is executed, and one evaluated to False is not. You can chain operations together using three operands: 'and', 'or', and 'not'. Operations can include checks for equality (`==`), inequality (`!=`), differences (`>`; `<`; `>=`; `<=`), presence in a data structure (`is in`; `is not in`), and Boolean value (`True`/`False`)
+Conditionals are the way you branch you program execution. You can set certain blocks of code to execute in certain cases and set flags to trigger certain blocks to execute. The basic idea behind conditionals is Boolean Logic, which consist of only two values: `True` & `False` (sometimes referred to as 1 and 0). A conditional expression that evaluates to True is executed, and one evaluated to False is not. You can chain operations together using three operands: 'and', 'or', and 'not'. Operations can include checks for equality (`==`), inequality (`!=`), differences (`>`; `<`; `>=`; `<=`), presence in a data structure (`is in`; `is not in`), and Boolean value (`True`/`False`). Operators are evaluated in order from `not` to `and` to `or`.
 
 #### Not
 Simple as the name implies, 'not' negates the value of the Boolean variable, flipping it from True to False and vice versa. You can use the `not` operator to negate a value, and the `!=` in a conditional
@@ -50,11 +50,10 @@ flag is True
 ...     print('Got here!')
 ...
 Got here!
+>>>
 ```
-
-
 #### And
-And requires both operands to be True for the expression to be true. Same as `not`, you can use the `and` operator to evaluate if two operands are both `True`
+And requires both operands to be True for the expression to be true. Same as `not`, you can use the `and` operator to evaluate if multiple operands are all `True`. As many operands you pass, ALL must be true for an `and` operator to evaluate to `True`.
 
 
 ```python
@@ -70,4 +69,14 @@ Made it!
 ...
 >>> 
 ```
+#### Or
+`or` works much like `and`, but only requires one of the values to be `True` for the expression to be `True`. 
 
+```python
+>>> flag1 = True
+>>> flag2 = False
+>>> if flag1 or flag2:  # True or False -> True
+...     print('Still got here!')
+...
+Still got here!
+```
