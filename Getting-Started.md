@@ -10,4 +10,15 @@ Make sure you're on the master branch. You can click the button on the left-hand
 
 [[https://github.com/fordham-css/TryPy/blob/DiBari_Wiki_add_images/images/branch.png]]
 
+### Step Three
+Click the clone or download button to bring up the widget to download a zip archive of the repository.
+
+[[https://github.com/fordham-css/TryPy/blob/DiBari_Wiki_add_images/images/download.png]]
+
+### Step Four
+Extract the zip archive to your computer. [Windows users](https://support.microsoft.com/en-us/help/14200/windows-compress-uncompress-zip-files) and [Mac users](http://smallbusiness.chron.com/open-zip-files-mac-53966.html) can follow their guides, while Linux users should have a sense of that already ;)
+
+### Step Five
+Navigate to wherever you extracted the files and get cracking! The README offers a guide for how to run the various programs in the repo and how to install the proper dependencies.
+
 # 2. Forking & Cloning the repo 
