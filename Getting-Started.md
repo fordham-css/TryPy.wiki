@@ -11,7 +11,7 @@ Make sure you're on the master branch. You can click the button on the left-hand
 [[https://github.com/fordham-css/TryPy/blob/DiBari_Wiki_add_images/images/branch.png]]
 
 ### Step Three
-Click the clone or download button to bring up the widget to download a zip archive of the repository.
+Click the clone or download button to bring up the widget to download a zip archive of the repository. Click the Download Zip button and specify a directory to save the archive file to.
 
 [[https://github.com/fordham-css/TryPy/blob/DiBari_Wiki_add_images/images/download.png]]
 
