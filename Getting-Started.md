@@ -30,12 +30,12 @@ You'll start by "forking" the repo, which will basically create a copy of this r
 Once you've forked the repo, you'll then clone the forked repo onto your machine through Git.
 [[https://github.com/fordham-css/TryPy/blob/master/images/clone1.png]]
 
-[[https://github.com/fordham-css/TryPy/blob/master/images/clone2.png]
+[[https://github.com/fordham-css/TryPy/blob/master/images/clone2.png]]
 
 # Step Two
 Right now your .git file points to only your snapped repository on Github. If you'd like to continue to receive updates when new tutorials are added, you'll need to add an `upstream` ref to the TryPy repo. To do so, enter the following git command.
 
-[[https://github.com/fordham-css/TryPy/blob/master/images/upstream1.png]
+[[https://github.com/fordham-css/TryPy/blob/master/images/upstream1.png]]
 
 Then if you want to update your fork with any changes made to the main TryPy repo you can enter the git command.
-[[https://github.com/fordham-css/TryPy/blob/master/images/upstream2.png]
+[[https://github.com/fordham-css/TryPy/blob/master/images/upstream2.png]]
