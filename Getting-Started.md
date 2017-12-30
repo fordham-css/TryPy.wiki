@@ -8,6 +8,6 @@ Navigate to the repository on [Github](https://github.com/fordham-css/TryPy)
 ### Step Two
 Make sure you're on the master branch. You can click the button on the left-hand side to see what branch you are currently on. The `master` branch should have a checkmark next to it.
 
-![Repo Branch List](https://imgur.com/lG9w1G0)
+[Imgur](https://i.imgur.com/lG9w1G0.png)
 
 # 2. Forking & Cloning the repo 
