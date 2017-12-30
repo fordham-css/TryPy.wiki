@@ -38,4 +38,5 @@ Right now your .git file points to only your snapped repository on Github. If yo
 [[https://github.com/fordham-css/TryPy/blob/master/images/upstream2.png]]
 
 Then if you want to update your fork with any changes made to the main TryPy repo you can enter the git command.
+
 [[https://github.com/fordham-css/TryPy/blob/master/images/upstream1.png]]
