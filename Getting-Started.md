@@ -2,4 +2,4 @@ This tutorial will cover getting the code from our TryPy repository onto your co
 
 # 1. Downloading the zip archive
 
-#2. Forking & Cloning the repo 
+# 2. Forking & Cloning the repo 
