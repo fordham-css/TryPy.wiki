@@ -23,7 +23,7 @@ Navigate to wherever you extracted the files and get cracking! The README offers
 
 # 2. Forking & Cloning the repo
 
-# Step One
+### Step One
 You'll start by "forking" the repo, which will basically create a copy of this repository in your Github account. Click the fork button in the top right corner of the repository to begin the fork.
 [[https://github.com/fordham-css/TryPy/blob/master/images/fork.png]]
 
@@ -32,7 +32,7 @@ Once you've forked the repo, you'll then clone the forked repo onto your machine
 
 [[https://github.com/fordham-css/TryPy/blob/master/images/clone2.png]]
 
-# Step Two
+### Step Two
 Right now your .git file points to only your snapped repository on Github. If you'd like to continue to receive updates when new tutorials are added, you'll need to add an `upstream` ref to the TryPy repo. To do so, enter the following git command.
 
 [[https://github.com/fordham-css/TryPy/blob/master/images/upstream2.png]]
