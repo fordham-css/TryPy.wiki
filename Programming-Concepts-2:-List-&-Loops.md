@@ -86,11 +86,7 @@ If you want to remove a value from the list, but you don't know the index of the
 >>> newList.remove('shorts')
 >>> newList
 ['socks', 'mittens', 'hat', 'gloves']
-```
-
-Note that `remove` will raise a `ValueError` if the value is not found:
-
-```python
+>>> # Note that `remove` will raise a `ValueError` if the value is not found
 >>> # From example list above
 >>> newList.remove('jacket')  # !!
 Traceback (most recent call last):
