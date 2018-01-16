@@ -31,8 +31,8 @@ To change the value stored in a list index, you can assign the index of the list
 4
 >>> myList
 ['grapes', 'banana', 3, 'kiwi']
->>> insert 'strawberries' into index 1
->>> slide every element one index higher 
+>>> # insert 'strawberries' into index 1
+>>> # slide every element one index higher 
 >>> myList.insert(1, 'strawberries')
 ['grapes', 'strawberries', 'banana', 3, 'kiwi']
 ```
