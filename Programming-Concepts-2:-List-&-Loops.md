@@ -79,15 +79,13 @@ Traceback (most recent call last):
 IndexError: list assignment index out of range
 ```
 
-If you want to remove a value from the list, but you don't know the index of the value, you can use the built in `remove` method lists have:
+If you want to remove a value from the list, but you don't know the index of the value, you can use the built in `remove` method lists have. Note that `remove` will raise a `ValueError` if the value is not found:
 
 ```python
 >>> newList = ['socks', 'mittens', 'hat', 'gloves', 'shorts']
 >>> newList.remove('shorts')
 >>> newList
 ['socks', 'mittens', 'hat', 'gloves']
->>> # Note that `remove` will raise a `ValueError` if the value is not found
->>> # From example list above
 >>> newList.remove('jacket')  # !!
 Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
