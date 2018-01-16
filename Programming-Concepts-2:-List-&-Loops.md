@@ -9,7 +9,8 @@ Lists are the way to store a collection of variables in Python. If you've used a
 >>> myList = ['apple', 'banana', 'orange']  # Start with a populated list
 >>> len(myList)
 3
->>> print(myList[1])  # Careful! Not the first element in the list, but the element at position 1
+>>> # Careful! Not the first element in the list, but the element at position 1
+>>> print(myList[1])
 banana
 >>> print(myList[0])
 apple
