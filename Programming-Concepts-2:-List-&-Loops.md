@@ -202,3 +202,40 @@ Help! I'm trapped in a while loop!
 ```
  
 ### For
+`for` loops also execute a block of code an arbitrary amount of times, but with a slight difference. These kinds of loops are given a range of values and loop over them. Each time the block executes, the next value in the range is used in the block. This process is known as "iteration", where you iterate over a range of elements:
+
+```python
+>>> # `range` returns a list of numbers, which is what
+>>> # we will iterate over. Like index splicing, we
+>>> # pass it an inclusive start value and an exclusive
+>>> # stop value
+>>> for i in range(0, 10):
+....    print(i)
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+```
+
+Many data structures in Python have built in iterators that allow you to loop over them. For example, to iterate over the contents of a list:
+
+```python
+>>> names = ['Sarah', 'Abbie', 'Lisa', 'Jane']
+>>> # The loop starts with the first element in the
+>>> # list as the context variable `name`. On the next
+>>> # iteration the next element from the list is used,
+>>> # and so on...
+>>> for name in names:
+....    print('Hi ' + name + ' !')
+Hi Sarah!
+Hi Abbie!
+Hi Lisa!
+Hi Jane!
+```
+
