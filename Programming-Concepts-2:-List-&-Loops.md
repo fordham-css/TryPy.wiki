@@ -125,7 +125,8 @@ i: 6
 i: 7
 i: 8
 i: 9
-# Once i == 10, conditional is no longer true; loop will not execute and program execution continues
+# Once i == 10, conditional is no longer true
+# Loop will not execute and program execution continues
 ```
 
 This can be useful for checking user input from the command line, to ensure a proper value is entered. For example, assume you have a prompt that asks the user to enter in a weekend day:
@@ -136,7 +137,7 @@ weekends = ['saturday', 'sunday']
 day = raw_input('What day of the weekend works for you? ') 
 
 while day.lower() not in weekends:
-    day = raw_input('That's not a day of the weekend. Try again: ') 
+    day = raw_input("That's not a day of the weekend. Try again: ") 
 ```
 
 Be warned! Your while loop will continue as long as the conditional is true, so if the conditional is never evaluated to false the loop will never end, causing an infinite loop:
