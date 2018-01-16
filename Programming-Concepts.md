@@ -2,10 +2,10 @@ This page will cover the various programming principles in each tutorial a bit m
 
 
 ### 1. Variables & Conditionals
-[Topic Guide](https://github.com/fordham-css/TryPy/wiki/Programming-Concepts:-Variables-&-Conditionals)
+[Topic Guide](https://github.com/fordham-css/TryPy/wiki/Programming-Concepts-1:-Variables-&-Conditionals)
 
 ### 2. Lists & Loops
-[Topic Guide](https://github.com/fordham-css/TryPy/wiki/Programming-Concepts:-List-&-Loops)
+[Topic Guide](https://github.com/fordham-css/TryPy/wiki/Programming-Concepts-2:-List-&-Loops)
 
 ### 3. Functions
 
