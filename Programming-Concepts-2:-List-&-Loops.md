@@ -92,9 +92,97 @@ Traceback (most recent call last):
 ValueError: list.remove(x): x not in list
 ```
 
+If you want to check if an value is in a list, you can use the `in` built in to check if the value you pass it is present in the list:
+
+```python
+>>> admins = ['Nick', 'Fry', 'Morty']
+>>> 'Nick' in admins
+True
+>>> 'Bender' in admins
+False
+>>> 'Hacker' not in admins
+True  # hopefuly..
+``` 
+
 ## Loops
 Loops make programming fun! Instead of tediously typing out a number of commands in sequence, you can write a loop that will execute the block of code it contains an arbitrary number of times. The two main loops used in programming are `while` and `for` loops. They act in a similar manner, but the way they are controlled differs slightly. Each loop is appropriate for different types of work.
 
 ### While
+`while` loops will execute a block of code if a conditional is true, and will continue to execute until the conditional is false. This can be thought of as a "conditional loop", an `if` statement that will continue to execute so long as the statement evaluates to true:
 
+```python
+>>> i = 0
+>>> while i < 10:
+....    print('i: ' + str(i))
+....    i += 1
+i: 0
+i: 1
+i: 2
+i: 3
+i: 4
+i: 5
+i: 6
+i: 7
+i: 8
+i: 9
+# Once i == 10, conditional is no longer true; loop will not execute and program execution continues
+```
+
+This can be useful for checking user input from the command line, to ensure a proper value is entered. For example, assume you have a prompt that asks the user to enter in a weekend day:
+
+```python
+weekends = ['saturday', 'sunday']
+
+day = raw_input('What day of the weekend works for you? ') 
+
+while day.lower() not in weekends:
+    day = raw_input('That's not a day of the weekend. Try again: ') 
+```
+
+Be warned! Your while loop will continue as long as the conditional is true, so if the conditional is never evaluated to false the loop will never end, causing an infinite loop:
+
+```python
+>>> while True:  # Will never get set to False; infinite loop!
+....    print("Help! I'm trapped in a while loop!")
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+Help! I'm trapped in a while loop!
+# ...
+# You get the idea
+```
+ 
 ### For
