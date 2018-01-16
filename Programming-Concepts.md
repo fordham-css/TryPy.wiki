@@ -8,9 +8,11 @@ This page will cover the various programming principles in each tutorial a bit m
 [Topic Guide](https://github.com/fordham-css/TryPy/wiki/Programming-Concepts-2:-List-&-Loops)
 
 ### 3. Functions
+[Topic Guide](https://github.com/fordham-css/TryPy/wiki/Programming-Concepts-3:-Functions)
 
 ### 4. Objects & Modules
+[Topic Guide](https://github.com/fordham-css/TryPy/wiki/Programming-Concepts-4:-Objects-&-Modules)
 
 ### 5. Python Built-Ins
-
+[Topic Guide](https://github.com/fordham-css/TryPy/wiki/Programming-Concepts-5:-Python-Built-Ins)
  
