@@ -129,6 +129,23 @@ i: 9
 >>> # Loop will not execute and program execution continues
 ```
 
+A common design pattern is to set a boolean variable to control the loop. This is known as a "flag", and is set to true before the loop is executed to ensure the loop is run the first time. The body of the loop contains logic to set the flag to false if some condition is met. In this way the flag is switched, the loop is no longer executed, and we go on our way:
+
+```python
+>>> flag = True
+>>> while flag:
+....    option = raw_input('Please select an option, or enter break to exit: ')
+....    option = option.lower()
+....    if option == 'foo':
+....        # Do something here
+....    elif option == 'bar':
+....        # Do some other stuff here
+....    elif option == 'break':
+....        flag = False  # Loop will not be executed again
+....    else:
+....        print('Enter a valid input')
+```
+
 This can be useful for checking user input from the command line, to ensure a proper value is entered. For example, assume you have a prompt that asks the user to enter in a weekend day:
 
 ```python
