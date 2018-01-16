@@ -1,4 +1,4 @@
-### Lists
+## Lists
 
 Lists are the way to store a collection of variables in Python. If you've used an array in C++, lists work very much the same way. They are 0-indexed, meaning the first element in the list is referred to by the [0] position in the list. They are initialized using the `[]` operator, and can be either assigned empty or populated with elements. They can store a variety of data types at once, meaning you can store string, integers, and other objects in the same list just fine.
 
@@ -91,3 +91,10 @@ Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
 ValueError: list.remove(x): x not in list
 ```
+
+## Loops
+Loops make programming fun! Instead of tediously typing out a number of commands in sequence, you can write a loop that will execute the block of code it contains an arbitrary number of times. The two main loops used in programming are `while` and `for` loops. They act in a similar manner, but the way they are controlled differs slightly. Each loop is appropriate for different types of work.
+
+### While
+
+### For
