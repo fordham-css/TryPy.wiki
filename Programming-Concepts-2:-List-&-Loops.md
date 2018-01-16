@@ -16,6 +16,46 @@ banana
 apple
 ```
 
+To change the value stored in a list index, you can assign the index of the list to a new value. To add another element to the list, you can use the `append` built in method for strings. This will add the element to the end of the list. If you want to put the element in a different position, you can use the `insert` built in to specify an index to put the new element in:
+
+```python
+>>> # From example list above
+>>> myList[0] = 'grapes'
+>>> myList
+['grapes', 'banana', 2]
+>>> myList[2] += 1
+>>> myList
+['grapes', 'banana', 3]
+>>> myList.append('kiwi')  # Will assign to index 4
+>>> len(myList)
+4
+>>> myList
+['grapes', 'banana', 3, 'kiwi']
+>>> insert 'strawberries' into index 1
+>>> slide every element one index higher 
+>>> myList.insert(1, 'strawberries')
+['grapes', 'strawberries', 'banana', 3, 'kiwi']
+```
+
+Beyond specifying a specific index in a list, you can "slice" the list by passing a range of values:
+
+```python
+>>> dopeList = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+>>> dopeList[3]
+3
+>>> # Return elements from index 3 inclusive to index 6 exclusive
+>>> dopeList[3:6]
+[3, 4, 5]
+>>> # Return elements from index 0 inclusive to index 4 exclusive
+>>> dopeList[:4]
+[0, 1, 2, 3]
+>>> # Returns elements from index 2 inclusive to the end of the list
+[2, 3, 4, 5, 6, 7, 8, 9]
+>>> # Returns whole list
+>>> dopeList[:]
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+```
+
 You can join two lists together with the `+` operator like so:
 
 ```python
@@ -29,7 +69,8 @@ You can join two lists together with the `+` operator like so:
 You can remove elements from the list using the `del` keyword, if you know the index of the element. Note that if you try to delete an index with no value, an `IndexError` is raised:
 
 ```python
->>> del list3[3]  # From example list above
+>>> # From example list above
+>>> del list3[3]
 >>> list3
 ['My', 'name', 'is']
 >>> del list3[3]  # No more element in this index!
@@ -50,7 +91,7 @@ If you want to remove a value from the list, but you don't know the index of the
 Note that `remove` will raise a `ValueError` if the value is not found:
 
 ```python
->>> # From above
+>>> # From example list above
 >>> newList.remove('jacket')  # !!
 Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
