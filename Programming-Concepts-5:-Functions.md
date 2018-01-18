@@ -40,5 +40,39 @@ Doing something simple...
 >>> ret_val = do_something_simple()
 Doing something simple...
 >>> type(ret_val)
-None
+NoneType
+```
+
+So far we've been passing parameters as positional arguments. This means that when the function is called, the first parameter passed to the function will be assigned to the first parameter of the function, the second parameter to the second, and so on. Note the difference in the following:
+
+```python
+>>> # Using the add() function from earlier:
+>>> add('Hello ', 'there!')
+Hello there!
+>>> add('there! ', 'Hello')
+there! Hello
+```
+ 
+Another way to pass arguments to a function is through keywords. The signature of the function, or the area where arguments are defined, specifies the name of the argument that should be specified. Keyword arguments define a default value to be used if the argument is not passed.
+
+```python
+>>> def greeting(time, name='there'):
+....    print('Hello ' + name + '!')
+....    print('The time is currently ' + time)
+....
+>>> greeting('12:00 PM', 'Nick')
+Hello Nick!
+The time is currently 12:00PM
+>>> greeting('11:00 AM')
+Hello there!
+The time is currently 11:00AM
+```
+
+Note that keyword arguments should always come after positional arguments. Doing otherwise would cause an `SyntaxError`:
+
+```python
+>>> greeting('John', '11:00AM')
+  File "<ipython-input-11-4f6f0e125523>", line 1
+    greeting(name='Nick', '11:00AM')
+SyntaxError: non-keyword arg after keyword arg
 ```
