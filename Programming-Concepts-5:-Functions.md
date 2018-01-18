@@ -5,7 +5,6 @@ Functions are used to specify a block of code to by a function name, which can t
 ....    """Return the sum of two numbers"""
 ....    return num1 + num2
 ....
->>>
 ```
 
 The first line defines a function named `add`, which accepts two parameters: `num1` and `num2`. The second line is referred to as a docstring, a comment explaining the behavior of the function. Docstrings are a way of documenting how code works, so future work on the same code is (relatively) painless.
