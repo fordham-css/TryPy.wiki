@@ -60,19 +60,19 @@ Another way to pass arguments to a function is through keywords. The signature o
 ....    print('Hello ' + name + '!')
 ....    print('The time is currently ' + time)
 ....
->>> greeting('12:00 PM', 'Nick')
+>>> greeting('12PM', 'Nick')
 Hello Nick!
-The time is currently 12:00PM
->>> greeting('11:00 AM')
+The time is currently 12PM
+>>> greeting('11AM')
 Hello there!
-The time is currently 11:00AM
+The time is currently 11AM
 ```
 
 Note that keyword arguments should always come after positional arguments. Doing otherwise would cause an `SyntaxError`:
 
 ```python
->>> greeting('John', '11:00AM')
+>>> greeting('John', '11AM')
   File "<ipython-input-11-4f6f0e125523>", line 1
-    greeting(name='Nick', '11:00AM')
+    greeting(name='Nick', '11AM')
 SyntaxError: non-keyword arg after keyword arg
 ```
