@@ -6,13 +6,14 @@ Functions are used to specify a block of code to by a function name, which can t
 ....    return num1 + num2
 ```
 
-The first line defines a function named `add`, which accepts two parameters: `num1` and `num2`. The function `returns` the value of the two numbers added together, which exits the function and returns `2` to the point of the program where the function was called:
+The first line defines a function named `add`, which accepts two parameters: `num1` and `num2`. The second line is referred to as a docstring, a comment explaining the behavior of the function. Docstrings are a way of documenting how code works, so future work on the same code is (relatively) painless. The function `returns` the value of the two numbers added together, which exits the function and returns `2` to the point of the program where the function was called:
 
 ```python
 >>> add(2, 2)
 4
->>> add(6, 9)
-15
+>>> # Can also take strings too!
+>>> add("Hello ", " there!")
+Hello there!
 >>> x = 10
 >>> y = 5
 >>> # Store the return value from add in a variable
