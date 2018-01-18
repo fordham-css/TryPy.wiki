@@ -9,7 +9,7 @@ Declaring variables is easy in Python. Simply use the '=' operator to assign a n
 >>> print x  
 5
 >>> x = 'John'
->>> print('Hello {}!'.format(x))  
+>>> print('Hello ' + x + '!')  
 Hello John!
 >>>
 ```
