@@ -1,1 +1,23 @@
-tmp
+Functions are used to specify a block of code to by a function name, which can they be used at other points in the program to execute the code defined in the function. Functions are a way to reuse the same chunk of code over and over again, which makes for fewer lines of code and an easier to read program. Functions can also take in parameters, which are values used in the context of the function. In this way a programmer can easily alter the behavior of the function using and allow for the function to operate on variables stored in program memory. Let's look at a simple example:
+
+```python
+>>> def add(num1, num2):
+....    """Return the sum of two numbers"""
+....    return num1 + num2
+```
+
+The first line defines a function named `add`, which accepts two parameters: `num1` and `num2`. The function `returns` the value of the two numbers added together, which exits the function and returns `2` to the point of the program where the function was called:
+
+```python
+>>> add(2, 2)
+4
+>>> add(6, 9)
+15
+>>> x = 10
+>>> y = 5
+>>> # Store the return value from add in a variable
+>>> # named sum
+>>> sum = add(10, 5)
+>>> print(sum)
+15
+```
