@@ -80,3 +80,33 @@ Note that keyword arguments should always come after positional arguments. Doing
     greeting(name='Nick', '11:00 AM')
 SyntaxError: non-keyword arg after keyword arg
 ```
+
+You can also pass arbitrary arguments to the function by including `**kwargs` in the function signature. This special parameter is included after all other parameters and captures any keyword arguments not captured by another keyword argument
+
+```python
+>>> def some_complex_function(records, user, url='http://example.com', **kwargs):
+....    print('Received kwargs: {}'.format(kwargs))
+....    print('Starting complex function with {} records..'.format(len(records)))
+....    register_user(user, url)  # Calling a function in a function!
+....    # Do more complex stuff..
+....
+>>> some_complex_function(records, 'Nick', url='https://mysite.org', respond=True, priority='LOW', status='PENDING')
+Received kwargs: {'respond': True, 'priority': 'LOW', 'status': 'PENDING'}
+Starting complex function with 6 records..
+```
+
+You can use `kwargs` as a dictionary to access the keyword arguments:
+ 
+```python
+>>> def some_complex_function(records, user, url='http://example.com', **kwargs):
+....    if kwargs.get('priority') == 'URGENT':
+....        print('Oh dear! On it right away!')
+....        do_something_urgent(records, user, url)
+....    print('Starting complex function with {} records..'.format(len(records)))
+....    register_user(user, url)  # Calling a function in a function!
+....    # Do more complex stuff..
+....
+>>> some_complex_function(records, 'Nick', url='https://mysite.org', respond=True, priority='URGENT', status='FAILED')
+Oh dear! On it right away!
+```
+
