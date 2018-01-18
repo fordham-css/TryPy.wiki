@@ -57,6 +57,11 @@ Another way to pass arguments to a function is through keywords. The signature o
 
 ```python
 >>> def greeting(time, name='there'):
+....    """
+....    Displays a greeting and prints the time
+....    @param time (str): Current time
+....    @param name (str): Optional name to use in the prompt
+....    """
 ....    print('Hello ' + name + '!')
 ....    print('The time is currently \'' + time + '\'')
 ....
