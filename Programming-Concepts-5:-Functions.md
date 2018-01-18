@@ -90,7 +90,14 @@ You can also pass arbitrary arguments to the function by including `**kwargs` in
 ....    register_user(user, url)  # Calling a function in a function!
 ....    # Do more complex stuff..
 ....
->>> some_complex_function(records, 'Nick', url='https://mysite.org', respond=True, priority='LOW', status='PENDING')
+>>> some_complex_function(
+....    records,
+....    'Nick',
+....    url='https://mysite.org',
+....    respond=True,
+....    priority='LOW',
+....    status='PENDING'
+....)
 Received kwargs: {'respond': True, 'priority': 'LOW', 'status': 'PENDING'}
 Starting complex function with 6 records..
 ```
@@ -106,7 +113,14 @@ You can use `kwargs` as a dictionary to access the keyword arguments:
 ....    register_user(user, url)  # Calling a function in a function!
 ....    # Do more complex stuff..
 ....
->>> some_complex_function(records, 'Nick', url='https://mysite.org', respond=True, priority='URGENT', status='FAILED')
+>>> some_complex_function(
+....    records,
+....    'Nick',
+....    url='https://mysite.org',
+....    respond=True,
+....    priority='URGENT',
+....    status='FAILED'
+....)
 Oh dear! On it right away!
 ```
 
